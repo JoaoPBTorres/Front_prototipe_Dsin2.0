@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url(/assets/background.png);
+    background-size: cover;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 600px;
+    width: 450px;
+    background-color: #ECEEEC;
+    border-radius: 15px;
+    position: relative;
+}
+
+.login_form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    height: 250px;
+}
+
+.input_login {
+    margin-bottom: 10px;
+    height: 66px;
+    width: 355px;
+    border-radius: 5px;
+    font-size: 20px;
+    text-align: center;
+    border-color: #969DA0;
+    border-top: #969DA0;
+}
+
+.enter_button {
+    height: 50px;
+    width: 366px;
+    background-color: #F8BC28;
+    border: none;
+}
+
+.logo {
+    position: absolute;
+    top: 50px;
+
+}
+
+.recover_password {
+    position: absolute;
+    left: 10px;
+    bottom: 0px;
+}
+
+.recover_password a {
+    text-decoration: none;
+    color: #F8BC28;
+}
